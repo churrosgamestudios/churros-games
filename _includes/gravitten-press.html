@@ -1,0 +1,182 @@
+{% assign p = site.data.products | where: "id", "gravitten" | first %}
+{% assign t = site.data.press.gravitten[page.lang] %}
+{% assign versions = site.pages | where: "i18n", page.i18n | sort: "lang" %}
+{% assign dir = '/assets/gravitten/press/' %}
+{% assign steam = 'https://store.steampowered.com/app/4199110/Gravitten/' %}
+{% assign demo = 'https://store.steampowered.com/app/4741050/Gravitten_Demo/' %}
+{% if t.steam_lang %}
+  {% assign steam = steam | append: '?l=' | append: t.steam_lang %}
+  {% assign demo = demo | append: '?l=' | append: t.steam_lang %}
+{% endif %}
+{% assign features = t.feature_list | default: p.features %}
+{% assign sx = t.file_suffix | default: '' %}
+{% capture trailer %}{{ dir }}gravitten_trailer_1080p{{ sx }}.mp4{% endcapture %}
+{% capture short %}{{ dir }}gravitten_trailer_short_1080p{{ sx }}.mp4{% endcapture %}
+{% capture vertical %}{{ dir }}gravitten_trailer_vertical_1080x1920{{ sx }}.mp4{% endcapture %}
+
+<div class="wrap">
+  <div class="product-hero">
+    <div class="hero-top">
+      {% include crumbs.html l1="Gravitten" l1_url="/gravitten/" current=t.crumb %}
+      <nav class="langs" aria-label="{{ t.languages }}">
+        {% for v in versions %}
+        <a href="{{ v.url | relative_url }}" lang="{{ v.lang }}" hreflang="{{ v.lang }}"{% if v.url == page.url %} aria-current="page"{% endif %}>{{ v.language }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+
+    <div class="banner">
+      <img src="{{ dir | append: 'capsule_header_920x430.png' | relative_url }}" alt="{{ t.key_art }}">
+    </div>
+
+    <div class="product-head">
+      <h1>{{ t.heading }}</h1>
+      <p class="sub">{{ t.summary | default: p.summary }}</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="{{ site.downloads_url }}gravitten_presskit_images.zip">{{ t.download_images }}</a>
+        <a class="btn" href="{{ site.downloads_url }}gravitten_presskit_videos{{ sx }}.zip">{{ t.download_videos }}</a>
+        <a class="btn" href="{{ demo }}" rel="noopener">{{ t.play_demo }}</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-body">
+    <div class="prose flush">
+      <p class="lede">{{ t.description | default: p.description }}</p>
+
+      <h2>{{ t.features }}</h2>
+      <ul class="features">
+        {% for f in features %}<li><span>{{ f.text | default: f }}</span></li>{% endfor %}
+      </ul>
+
+      <h2>{{ t.full_trailer }}</h2>
+      <div class="press-art">
+        <figure class="w6">
+          <video controls playsinline preload="none" width="1920" height="1080"
+                 poster="{{ dir | append: 'gravitten_trailer' | append: sx | append: '.webp' | relative_url }}">
+            {% include video-src.html mp4=trailer %}
+          </video>
+          <figcaption><b>{{ t.trailer }}</b><span>1920×1080 MP4, 71 {{ t.seconds }}</span><a href="{{ t.trailer_url | default: 'https://www.youtube.com/watch?v=WyzMDqtdZj4' }}" target="_blank" rel="noopener">{{ t.youtube }}</a><a href="{{ trailer | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+      </div>
+
+      <h2>{{ t.short_trailers }}</h2>
+      <div class="press-art press-shorts">
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080"
+                 poster="{{ dir | append: 'gravitten_trailer_short' | append: sx | append: '.webp' | relative_url }}">
+            {% include video-src.html mp4=short %}
+          </video>
+          <figcaption><b>{{ t.horizontal }}</b><span>1920×1080 MP4, 25 {{ t.seconds }}</span><a href="{{ short | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" width="1080" height="1920"
+                 poster="{{ dir | append: 'gravitten_trailer_vertical' | append: sx | append: '.webp' | relative_url }}">
+            {% include video-src.html mp4=vertical %}
+          </video>
+          <figcaption><b>{{ t.vertical }}</b><span>1080×1920 MP4, 25 {{ t.seconds }}</span><a href="{{ vertical | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+      </div>
+
+      <h2>{{ t.screenshots }}</h2>
+      <div class="shots">
+        {% for s in p.screenshots %}
+        {% assign alt = t.shot_alts[forloop.index0] | default: s.alt %}
+        {% assign src = s.src %}
+        {% if forloop.last and t.editor_shot %}{% assign src = t.editor_shot %}{% endif %}
+        <a class="shot" href="{{ src | replace: '.webp', '.png' | relative_url }}" target="_blank" rel="noopener">
+          <img src="{{ src | relative_url }}" alt="{{ alt }}" width="{{ s.w }}" height="{{ s.h }}" loading="lazy">
+        </a>
+        {% endfor %}
+      </div>
+      <p>{{ t.screenshots_note }}</p>
+      <script src="{{ '/assets/js/gallery.js' | relative_url }}" defer></script>
+
+      <h2>{{ t.clips_heading }}</h2>
+      <div class="press-art">
+        {% assign clips = "gravity-change,gravity-switch,obstacles,editor" | split: "," %}
+        {% for c in clips %}
+        {% capture clip %}/assets/clips/gravitten/{{ c }}{% endcapture %}
+        {% capture clip_mp4 %}{{ clip }}.mp4{% endcapture %}
+        {% capture full %}{{ dir }}clips/gravitten_{{ c }}.mp4{% endcapture %}
+        <figure class="w3">
+          <video muted loop autoplay playsinline controls preload="none" width="840" height="472"
+                 poster="{{ clip | append: '.webp' | relative_url }}">
+            {% include video-src.html mp4=clip_mp4 %}
+          </video>
+          <figcaption><b>{{ t.clips[forloop.index0] }}</b><span>1170×658 MP4</span><a href="{{ full | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+
+      <h2>{{ t.logo_heading }}</h2>
+      <div class="press-art">
+        <figure class="w6">
+          <div class="press-logo"><img src="{{ dir | append: 'logo_white_1280x177.png' | relative_url }}" alt="{{ t.logo_alt }}" width="1280" height="177"></div>
+          <figcaption><b>{{ t.logo }}</b><span>1280×177 PNG</span><a href="{{ dir | append: 'logo_white_1280x177.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w4">
+          <img src="{{ dir | append: 'capsule_main_1232x706.png' | relative_url }}" alt="{{ t.capsule_main }}" width="1232" height="706" loading="lazy">
+          <figcaption><b>{{ t.capsule_main }}</b><span>1232×706 PNG</span><a href="{{ dir | append: 'capsule_main_1232x706.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w2">
+          <img src="{{ dir | append: 'capsule_vertical_748x896.png' | relative_url }}" alt="{{ t.capsule_vertical }}" width="748" height="896" loading="lazy">
+          <figcaption><b>{{ t.capsule_vertical }}</b><span>748×896 PNG</span><a href="{{ dir | append: 'capsule_vertical_748x896.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w3">
+          <img src="{{ dir | append: 'capsule_header_920x430.png' | relative_url }}" alt="{{ t.capsule_header }}" width="920" height="430" loading="lazy">
+          <figcaption><b>{{ t.capsule_header }}</b><span>920×430 PNG</span><a href="{{ dir | append: 'capsule_header_920x430.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w3">
+          <img src="{{ dir | append: 'capsule_small_462x174.png' | relative_url }}" alt="{{ t.capsule_small }}" width="462" height="174" loading="lazy">
+          <figcaption><b>{{ t.capsule_small }}</b><span>462×174 PNG</span><a href="{{ dir | append: 'capsule_small_462x174.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w2">
+          <img src="{{ dir | append: 'capsule_library_600x900.png' | relative_url }}" alt="{{ t.capsule_library }}" width="600" height="900" loading="lazy">
+          <figcaption><b>{{ t.capsule_library }}</b><span>600×900 PNG</span><a href="{{ dir | append: 'capsule_library_600x900.png' | relative_url }}" download>{{ t.download }}</a></figcaption>
+        </figure>
+        <figure class="w4">
+          <img src="{{ dir | append: 'hero_web.jpg' | relative_url }}" alt="{{ t.hero_alt }}" width="1920" height="620" loading="lazy">
+          <figcaption><b>{{ t.hero }}</b><span>3840×1240 PNG</span><a href="{{ dir | append: 'library_hero_3840x1240.png' | relative_url }}" download>{{ t.download_full }}</a></figcaption>
+        </figure>
+      </div>
+
+      <h2>{{ t.about_heading }}</h2>
+      <p>{{ site.title }} {{ t.about }} <a href="{{ '/about/' | relative_url }}">{{ t.about_link }}</a>.</p>
+
+      <p>{{ t.usage }}</p>
+    </div>
+
+    <aside class="aside">
+      <div>
+        <h3>{{ t.contact }}</h3>
+        <p class="press-mail"><a href="mailto:{{ site.email }}">{{ site.email | replace: "@", "@<wbr>" }}</a></p>
+        <p class="press-note">{{ t.contact_note }}</p>
+        <p class="press-note">{{ t.contact_backup }}<br><a href="mailto:{{ site.email_backup }}">{{ site.email_backup | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+
+      <hr class="sep">
+
+      <dl>
+        <div><dt>{{ t.developer }}</dt><dd>{{ site.title }}</dd></div>
+        <div><dt>{{ t.release_date }}</dt><dd>{{ t.release }}</dd></div>
+        <div><dt>{{ t.demo }}</dt><dd>{{ t.demo_status }}</dd></div>
+        <div><dt>{{ t.platforms }}</dt><dd>{{ t.platform_list }}</dd></div>
+        <div><dt>{{ t.controller }}</dt><dd>{{ t.controller_value }}</dd></div>
+        <div><dt>{{ t.languages }}</dt><dd>{{ t.language_list }}</dd></div>
+        <div><dt>{{ t.engine }}</dt><dd>{{ p.engine }}</dd></div>
+        <div><dt>{{ t.price }}</dt><dd>{{ t.price_value }}</dd></div>
+      </dl>
+
+      <hr class="sep">
+
+      <div>
+        <h3>{{ t.links }}</h3>
+        <ul class="links">
+          <li><a href="{{ steam }}" rel="noopener">Steam</a></li>
+          <li><a href="{{ demo }}" rel="noopener">{{ t.steam_demo }}</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>

@@ -1,0 +1,311 @@
+en:
+  crumb: Press kit
+  heading: Gravitten press kit
+  languages: Languages
+  key_art: Gravitten key art
+  download_images: Download images (.zip, 15 MB)
+  download_videos: Download videos (.zip, 86 MB)
+  play_demo: Play the demo on Steam
+  features: Features
+  full_trailer: Full trailer
+  short_trailers: Short trailers
+  trailer: Trailer
+  horizontal: Horizontal
+  vertical: Vertical
+  seconds: s
+  download: Download
+  download_full: Download full size
+  screenshots: Screenshots
+  screenshots_note: Full-size 1920×1080 PNGs open from each screenshot.
+  clips_heading: Gameplay clips
+  clips:
+    - Shifting gravity
+    - Gravity switchers
+    - Traps and obstacles
+    - Level editor
+  logo_heading: Logo and key art
+  logo: Logo, white on transparent
+  logo_alt: Gravitten logo, white
+  capsule_main: Main capsule
+  capsule_vertical: Vertical capsule
+  capsule_header: Header capsule
+  capsule_small: Small capsule
+  capsule_library: Library capsule
+  hero: Library hero background
+  hero_alt: "Library hero background: an upside-down meadow above a sky of floating islands"
+  about_heading: About the developer
+  about: >-
+    is a small independent studio from Poland, self-publishing games in the
+    Godot Engine and apps for Android.
+  about_link: More about the studio
+  usage: All assets on this page may be used for coverage of Gravitten.
+  contact: Press contact
+  contact_note: Press, creators and Steam keys
+  contact_backup: "If your email bounces, use this one:"
+  developer: Developer
+  release_date: Release date
+  release: January 6, 2027
+  demo: Demo
+  demo_status: Available now on Steam
+  platforms: Platforms
+  platform_list: Windows, macOS, Linux
+  controller: Controller
+  controller_value: Full support
+  language_list: English, French, German, Spanish, Portuguese, Polish, Japanese, Korean, Simplified Chinese
+  engine: Engine
+  price: Price
+  price_value: TBA
+  links: Links
+  steam_demo: Steam demo
+  youtube: Watch on YouTube
+
+ja:
+  crumb: プレスキット
+  heading: Gravitten プレスキット
+  languages: 言語
+  steam_lang: japanese
+  file_suffix: _ja
+  summary: >-
+    上が下に、左が右になる、マス目移動の3Dパズルアクション。重力を無視する子猫「Gravitten」を導いて、個性豊かな5つのバイオームにまたがる100のステージを攻略しよう。まだ物足りない？レベルエディターで自分だけのステージを作って、ほかのプレイヤーが作ったステージも遊んでみよう！
+  description: >-
+    Gravitten は、常識をくつがえすパズルアクションゲーム。抽象的なステージで3D視点を切り替える能力を使い、ゴールを目指して進んでいくよ。とんでもない空間パズルに挑み、障害物をかわし、カギを集めて出口を見つけよう。さらにゲーム内レベルエディター搭載で、遊び方は無限大！
+  feature_list:
+    - 決められたエリア内で重力を切り替えよう
+    - 回転できるブロックや重力スイッチを使って、視点をガラッと変えてみよう
+    - 罠やクセの強い障害物を見極めながら、複雑なステージをスマートに進もう
+    - 内蔵のレベルエディターで自由に遊ぼう。自分で作って、プレイして、オンラインで他のプレイヤーとシェアもできるよ
+    - それぞれのバイオームには独自のギミックが用意されているから、うまく使いこなして新しいルートを見つけ、隠された秘密を解き明かそう！
+  shot_alts:
+    - 草原の氷の道の上、罠に挟まれた猫
+    - 霧に包まれたスチームパンクの街の上空に並ぶベルトコンベア
+    - 宇宙バイオームで画面が2匹の猫に分かれた様子
+    - 氷のブロックの道の横で、ヒーターに熱せられた猫
+    - 頭上にスチームパンクの街が広がる中、壁を歩いて登る猫
+    - アトランティスの足場の間を流れる泡
+    - レベルエディター
+  key_art: Gravitten キーアート
+  download_images: 画像をダウンロード（.zip、15 MB）
+  download_videos: 動画をダウンロード（.zip、86 MB）
+  play_demo: Steamで体験版をプレイ
+  features: 特徴
+  full_trailer: フルトレーラー
+  short_trailers: ショートトレーラー
+  trailer: トレーラー
+  horizontal: 横型
+  vertical: 縦型
+  seconds: 秒
+  download: ダウンロード
+  download_full: フルサイズをダウンロード
+  screenshots: スクリーンショット
+  screenshots_note: 各スクリーンショットをクリックすると、1920×1080のフルサイズPNGが開きます。
+  clips_heading: ゲームプレイ映像
+  clips:
+    - 重力の切り替え
+    - 重力スイッチ
+    - 罠と障害物
+    - レベルエディター
+  logo_heading: ロゴとキーアート
+  logo: ロゴ（白・透過）
+  logo_alt: Gravitten ロゴ（白）
+  capsule_main: メインカプセル
+  capsule_vertical: 縦型カプセル
+  capsule_header: ヘッダーカプセル
+  capsule_small: 小型カプセル
+  capsule_library: ライブラリカプセル
+  hero: ライブラリヒーロー背景
+  hero_alt: ライブラリヒーロー背景：逆さまの草原と、浮島が浮かぶ空
+  about_heading: 開発者について
+  about: >-
+    はポーランドの小さなインディースタジオです。Godot Engine で制作したゲームと
+    Android 向けアプリを自主パブリッシングしています。
+  about_link: スタジオについて（英語）
+  usage: 本ページの素材は、Gravitten の紹介・報道目的で自由にご利用いただけます。
+  contact: プレス窓口
+  contact_note: 取材、クリエイター、Steamキーのお問い合わせ
+  contact_backup: メールが届かない場合はこちらへ：
+  developer: 開発元
+  release_date: 発売日
+  release: 2027年1月6日
+  demo: 体験版
+  demo_status: Steamで配信中
+  platforms: 対応プラットフォーム
+  platform_list: Windows、macOS、Linux
+  controller: コントローラー
+  controller_value: フル対応
+  language_list: 日本語、英語、フランス語、ドイツ語、スペイン語、ポルトガル語、ポーランド語、韓国語、中国語（簡体字）
+  engine: エンジン
+  price: 価格
+  price_value: 未定
+  links: リンク
+  steam_demo: Steam体験版
+  youtube: YouTubeで見る
+
+pl:
+  crumb: Materiały prasowe
+  heading: "Gravitten: materiały prasowe"
+  languages: Języki
+  steam_lang: polish
+  file_suffix: _pl
+  summary: >-
+    Platformówka logiczna 3D z ruchem po siatce, w której góra to dół, a lewo to
+    prawo. Poprowadź Gravittena, kota, który sprzeciwia się grawitacji, przez 100
+    poziomów w 5 różnych biomach. Mało ci? Zbuduj własne w edytorze poziomów
+    i graj w poziomy stworzone przez innych graczy.
+  description: >-
+    Gravitten to łamiąca schematy platformowa gra logiczna z abstrakcyjnymi
+    poziomami, w której musisz wykorzystać zdolność do zmiany perspektywy 3D,
+    aby dotrzeć do celu. Staw czoła szalonym wyzwaniom przestrzennym, omijaj
+    przeszkody, zbieraj klucze i znajdź wyjście. Dzięki wbudowanemu edytorowi
+    poziomów potencjał zabawy staje się nieskończony!
+  feature_list:
+    - Zmieniaj grawitację w wyznaczonych strefach
+    - Używaj obrotowych bloków i przełączników grawitacji, aby gwałtownie zmienić swoją perspektywę
+    - Poruszaj się po złożonych poziomach, strategicznie unikając pułapek i podstępnych przeszkód
+    - Pobaw się wbudowanym edytorem poziomów. Twórz, graj i udostępniaj swoje dzieła innym graczom
+    - Każdy biom ma swoje unikalne mechaniki rozgrywki
+  shot_alts:
+    - Kot na lodowej ścieżce na łące, między pułapkami
+    - Taśmociągi wysoko nad steampunkowym miastem we mgle
+    - Dwa koty na podzielonym ekranie w kosmicznym biomie
+    - Kot rozgrzany podgrzewaczem obok ścieżki z lodowych bloków
+    - Wspinaczka po ścianie, nad głową steampunkowe miasto
+    - Strumień bąbli między platformami w Atlantydzie
+    - Edytor poziomów
+  key_art: Grafika główna Gravitten
+  download_images: Pobierz grafiki (.zip, 15 MB)
+  download_videos: Pobierz filmy (.zip, 86 MB)
+  play_demo: Zagraj w demo na Steamie
+  features: Najważniejsze cechy
+  full_trailer: Zwiastun
+  short_trailers: Krótkie zwiastuny
+  trailer: Zwiastun
+  horizontal: Poziomy
+  vertical: Pionowy
+  seconds: s
+  download: Pobierz
+  download_full: Pobierz w pełnym rozmiarze
+  screenshots: Zrzuty ekranu
+  screenshots_note: Każdy zrzut otwiera się jako PNG w pełnym rozmiarze 1920×1080.
+  clips_heading: Fragmenty rozgrywki
+  clips:
+    - Zmiana grawitacji
+    - Przełączniki grawitacji
+    - Pułapki i przeszkody
+    - Edytor poziomów
+  logo_heading: Logo i grafiki
+  logo: Logo, białe na przezroczystym tle
+  logo_alt: Logo Gravitten, białe
+  capsule_main: Kapsuła główna
+  capsule_vertical: Kapsuła pionowa
+  capsule_header: Kapsuła nagłówka
+  capsule_small: Mała kapsuła
+  capsule_library: Kapsuła biblioteki
+  hero: Tło biblioteki
+  hero_alt: "Tło biblioteki: odwrócona łąka nad niebem pełnym latających wysp"
+  about_heading: O studiu
+  about: >-
+    to małe niezależne studio z Polski, które samodzielnie wydaje gry na silniku
+    Godot i aplikacje na Androida.
+  about_link: Więcej o studiu (po angielsku)
+  usage: Wszystkie materiały z tej strony można wykorzystywać w publikacjach o grze Gravitten.
+  contact: Kontakt dla prasy
+  contact_note: Prasa, twórcy i klucze Steam
+  contact_backup: "Jeśli mail nie dochodzi, napisz tutaj:"
+  developer: Twórca
+  release_date: Data premiery
+  release: 6 stycznia 2027
+  demo: Demo
+  demo_status: Dostępne na Steamie
+  platforms: Platformy
+  platform_list: Windows, macOS, Linux
+  controller: Kontroler
+  controller_value: Pełna obsługa
+  language_list: polski, angielski, francuski, niemiecki, hiszpański, portugalski, japoński, koreański, chiński uproszczony
+  engine: Silnik
+  price: Cena
+  price_value: Do ogłoszenia
+  links: Linki
+  steam_demo: Demo na Steamie
+  youtube: Obejrzyj na YouTube
+
+zh-Hans:
+  crumb: 媒体资料包
+  heading: Gravitten 媒体资料包
+  languages: 语言
+  steam_lang: schinese
+  file_suffix: _zh
+  editor_shot: /assets/gravitten/press/screenshots/gravitten_07_zh.webp
+  trailer_url: https://www.bilibili.com/video/BV1VFCtzFEfH/
+  summary: >-
+    一款基于网格移动的 3D 解谜平台游戏，在这里上即是下，左即是右。带领能违反重力的可爱小猫 Gravitten，闯过 5 大风格迥异生态区中的 100 个关卡。还不过瘾？在关卡编辑器中打造属于你的关卡，再来挑战其他玩家创作的关卡吧！
+  description: >-
+    Gravitten 是一款挑战逻辑极限的解谜平台游戏，关卡设计抽象又富有创意。你需要灵活切换 3D 视角，找出通往终点的正确路线。面对疯狂的空间错位挑战，闪避致命陷阱与障碍物、收集钥匙，成功找到出口！更棒的是，游戏内建关卡编辑器，让乐趣无限延伸！
+  feature_list:
+    - 在指定区域内切换重力方向
+    - 利用可旋转方块与重力开关，彻底颠覆你的视角与思维
+    - 在复杂多变的关卡中穿梭前进，精准走位，策略性避开陷阱与高难度障碍
+    - 使用内建关卡编辑器自由创作，打造专属关卡，并与全球玩家线上分享、挑战彼此的创意
+    - 每个生态区都拥有独特的游戏机制，善用它们，发现全新路线，解锁隐藏秘密
+  shot_alts:
+    - 草地生态区的冰面小路上，小猫身处陷阱之间
+    - 传送带高悬在雾气笼罩的蒸汽朋克城市上空
+    - 太空生态区的分屏画面，两只小猫同时行动
+    - 被加热器烤热的小猫，旁边是冰块组成的道路
+    - 小猫沿着墙面行走，蒸汽朋克城市悬在头顶
+    - 亚特兰蒂斯平台之间的气泡流
+    - 关卡编辑器
+  key_art: Gravitten 主视觉图
+  download_images: 下载图片（.zip，15 MB）
+  download_videos: 下载视频（.zip，86 MB）
+  play_demo: 在 Steam 试玩 Demo
+  features: 游戏特色
+  full_trailer: 完整预告片
+  short_trailers: 短版预告片
+  trailer: 预告片
+  horizontal: 横版
+  vertical: 竖版
+  seconds: 秒
+  download: 下载
+  download_full: 下载原图
+  screenshots: 游戏截图
+  screenshots_note: 点击截图可打开 1920×1080 的 PNG 原图。
+  clips_heading: 玩法片段
+  clips:
+    - 切换重力
+    - 重力开关
+    - 陷阱与障碍
+    - 关卡编辑器
+  logo_heading: 标志与宣传图
+  logo: 标志（白色，透明背景）
+  logo_alt: Gravitten 标志（白色）
+  capsule_main: 主宣传图
+  capsule_vertical: 竖版宣传图
+  capsule_header: 横幅宣传图
+  capsule_small: 小型宣传图
+  capsule_library: Steam 库封面
+  hero: Steam 库背景图
+  hero_alt: Steam 库背景图：倒悬的草地，下方是漂浮着岛屿的天空
+  about_heading: 关于开发者
+  about: >-
+    是一家来自波兰的小型独立工作室，自主发行使用 Godot 引擎制作的游戏以及 Android 应用。
+  about_link: 了解更多（英文）
+  usage: 本页所有素材均可用于与 Gravitten 相关的报道、视频和直播。
+  contact: 媒体联系方式
+  contact_note: 媒体、内容创作者与 Steam 激活码
+  contact_backup: 如果邮件发送失败，请使用备用邮箱：
+  developer: 开发者
+  release_date: 发售日期
+  release: 2027年1月6日
+  demo: 试玩版
+  demo_status: 已在 Steam 上线
+  platforms: 平台
+  platform_list: Windows、macOS、Linux
+  controller: 手柄
+  controller_value: 完全支持
+  language_list: 简体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语、波兰语
+  engine: 引擎
+  price: 价格
+  price_value: 待公布
+  links: 链接
+  steam_demo: Steam 试玩版
+  youtube: 在哔哩哔哩观看
